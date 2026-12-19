@@ -1,6 +1,7 @@
+.vite/
+**/.vite/
 node_modules/
 .env
-.env.local
-.env.production
+.env.*
 dist/
 build/
